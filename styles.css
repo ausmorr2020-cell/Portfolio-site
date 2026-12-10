@@ -1,0 +1,76 @@
+/* Page background, custom font family, and main text color */
+body {
+  background-color: #2f3e46;
+  color: #ffffff;
+  font-family: Verdana, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Styled header area in Ocean Atlantic Blue */
+#header {
+  background-color: #1b4965;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px;
+  border-bottom: 3px solid #62b6cb;
+}
+
+h1 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.welcome {
+  color: #bee9e8;
+  font-size: 16px;
+}
+
+/* Content sections in dark slate grey */
+.section {
+  background-color: #354f52;
+  border: 2px solid #52796f;
+  margin: 20px;
+  padding: 20px;
+}
+
+/* Second distinct text color for section headings */
+h2 {
+  color: #bee9e8;
+}
+
+p {
+  color: #ffffff;
+}
+
+/* Bullet list spacing */
+ul {
+  color: #ffffff;
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* Hyperlink styling */
+a {
+  color: #62b6cb;
+  font-weight: bold;
+}
+
+/* Image sizing and border */
+img {
+  width: 350px;
+  border: 2px solid #bee9e8;
+  margin-top: 10px;
+}
+
+/* Footer styling */
+footer {
+  background-color: #1b4965;
+  color: #bee9e8;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
